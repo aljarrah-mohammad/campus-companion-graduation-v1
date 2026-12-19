@@ -1,3 +1,7 @@
+> 📌 **This is the original graduation version (team project, Yarmouk University).**
+> It is kept unchanged for reference. The redeveloped version, with many new features, is here:
+> https://github.com/aljarrah-mohammad/campus-companion
+
 # 🎓 Campus Companion — AI-Powered Study Planner
 
 A data-science graduation project (B.Sc. Computer Information Systems, Yarmouk University, team of 4) that analyses student habits and builds a **Streamlit** web app for managing courses and generating study roadmaps.
